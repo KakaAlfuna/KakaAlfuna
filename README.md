@@ -1,21 +1,55 @@
 # Kaka Alfuna Zhafran
 
-Backend and AI systems engineer. I build LLM features and high-concurrency systems that hold up in production.
+**Backend & AI Engineer**
 
-Based in Denpasar, Indonesia. [kaka.systemcraft.id](https://kaka.systemcraft.id) · [LinkedIn](https://www.linkedin.com/in/kakaalfuna) · kakaalfuna3@gmail.com
+Building backend systems, AI applications, and cloud infrastructure.
 
-## What I work on
+[Portfolio](https://kaka.systemcraft.id) | [LinkedIn](https://linkedin.com/in/kakaalfuna)
 
-**Monolit Labs** — internal AI tooling and a self-serve diagnostic product. A conversion-audit tool that renders a submitted URL in a pooled Chromium instance, splits it into sections through deterministic DOM analysis, then runs Lighthouse, a structural checker, and one vision-LLM pass over the section screenshots. Redis and BullMQ for the queue. The interesting part is what it refuses to do: when a page loads without its stylesheets, the model pass is skipped entirely rather than analyzing a broken render and reporting it with confidence.
+## Engineering Focus
 
-**Systemcraft.id** — my own practice. Client platforms and the infrastructure under them: a campaign platform for a major Indonesian bank with roughly 100,000 visitors and 9,000 registered participants, zero-downtime releases using Docker Compose, and a CMS replatform from Strapi to Drupal 11 where a facade module served the JSON API shape the frontend already expected, so the existing Next.js app switched over by changing one environment variable.
+### Backend Engineering
+- API design and system architecture
+- Database transactions and concurrency handling
+- Caching, background jobs, and event-driven systems
+- Third-party service integration
 
-Before that, two years on global ticketing and event platforms across Australia, Singapore, Malaysia and Indonesia, where ticket-war events were losing transactions to race conditions until the custom Redis distributed lock gave way to a MongoDB replica set with native distributed transactions.
+### AI Engineering
+- AI agents and tool calling
+- Model Context Protocol (MCP)
+- Retrieval and structured output
+- AI workflow automation
+- Machine learning experiments
 
-## Stack
+### Infrastructure & DevOps
+- Containerized application deployment
+- Cloud infrastructure and server management
+- CI/CD and application configuration
+- Logging, monitoring, and debugging
 
-**Backend** Go, Node.js, Python, REST, gRPC, microservices, event-driven architecture
-**Data** MongoDB (replica sets, distributed transactions), Redis (distributed locks, BullMQ), PostgreSQL
-**Cloud** AWS (ECS, EC2, auto-scaling), GCP, Cloudflare Workers, Docker, NGINX, GitHub Actions
-**AI systems** LLM and vision-LLM pipelines, retrieval, structured output with schema validation, tool calling, eval sets, CatBoost
-**Frontend** Next.js, React, Vue.js, Tailwind
+## Technical Stack
+
+| Category | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Go, Python, PHP |
+| Backend | Node.js, Express, NestJS, FastAPI, Laravel |
+| AI | Mastra, LangGraph, MCP, OpenAI, Gemini |
+| Data | PostgreSQL, MongoDB, Redis, MySQL |
+| Async Processing | BullMQ, Temporal |
+| Infrastructure | AWS, Docker, Cloudflare, NGINX |
+| Frontend | Next.js, React, Vue.js |
+| Testing | Playwright, Selenium, Locust |
+
+## Currently Exploring
+
+- Machine learning fundamentals and model evaluation
+- Agent architecture and context management
+- Applied AI and conventional software architecture
+- Reliability and verification in AI-assisted development
+
+## Engineering Principles
+
+- Understand the problem before choosing the technology.
+- Evaluate trade-offs and avoid unnecessary complexity.
+- Validate system behavior through testing and observation.
+- Learn through implementation and experimentation.
